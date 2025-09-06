@@ -1,12 +1,9 @@
----
-
 # Privacy Policy for Cal Hub – Calorie Tracker
 
-*Last updated: \[09/06/2025]*
+*Last updated: 09/06/2025*
 
 Cal Hub – Calorie Tracker (“the App”) respects your privacy. This Privacy Policy explains how we collect, use, and safeguard your information when you use our mobile application.
 
----
 
 ## 1. Information We Collect
 
